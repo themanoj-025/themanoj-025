@@ -1,17 +1,17 @@
 {
   "username": "themanoj-025",
-  "generated_at": "2026-11-28T23:29:46Z",
+  "generated_at": "2026-11-29T06:40:28Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 12390,
-  "active_days": 97,
-  "avg_per_active_day": 127.7,
+  "total_contributions": 12396,
+  "active_days": 98,
+  "avg_per_active_day": 126.5,
   "current_streak": {
-    "length": 5,
+    "length": 6,
     "start": "2026-11-24",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
     "length": 85,
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 408
+      "total": 414
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 43
+      "count": 44
+    },
+    {
+      "date": "2026-11-29",
+      "count": 5
     }
   ]
 }
