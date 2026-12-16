@@ -1,21 +1,21 @@
 {
   "username": "themanoj-025",
-  "generated_at": "2026-12-16T16:55:04Z",
+  "generated_at": "2026-12-16T22:49:06Z",
   "range": {
     "start": "2025-12-14",
     "end": "2026-12-16"
   },
-  "total_contributions": 12848,
-  "active_days": 114,
-  "avg_per_active_day": 112.7,
+  "total_contributions": 12788,
+  "active_days": 115,
+  "avg_per_active_day": 111.2,
   "current_streak": {
     "length": 23,
     "start": "2026-11-24",
     "end": "2026-12-16"
   },
   "longest_streak": {
-    "length": 84,
-    "start": "2026-08-15",
+    "length": 85,
+    "start": "2026-08-14",
     "end": "2026-11-06"
   },
   "best_day": {
@@ -57,7 +57,7 @@
     },
     {
       "month": "2026-08",
-      "total": 7338
+      "total": 7354
     },
     {
       "month": "2026-09",
@@ -69,11 +69,11 @@
     },
     {
       "month": "2026-11",
-      "total": 458
+      "total": 417
     },
     {
       "month": "2026-12",
-      "total": 424
+      "total": 389
     }
   ],
   "days": [
@@ -1051,11 +1051,11 @@
     },
     {
       "date": "2026-08-14",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-08-15",
-      "count": 310
+      "count": 325
     },
     {
       "date": "2026-08-16",
@@ -1467,15 +1467,15 @@
     },
     {
       "date": "2026-11-26",
-      "count": 11
+      "count": 10
     },
     {
       "date": "2026-11-27",
-      "count": 61
+      "count": 38
     },
     {
       "date": "2026-11-28",
-      "count": 44
+      "count": 27
     },
     {
       "date": "2026-11-29",
@@ -1487,11 +1487,11 @@
     },
     {
       "date": "2026-12-01",
-      "count": 18
+      "count": 7
     },
     {
       "date": "2026-12-02",
-      "count": 15
+      "count": 10
     },
     {
       "date": "2026-12-03",
@@ -1507,27 +1507,27 @@
     },
     {
       "date": "2026-12-06",
-      "count": 148
+      "count": 140
     },
     {
       "date": "2026-12-07",
-      "count": 90
+      "count": 83
     },
     {
       "date": "2026-12-08",
-      "count": 75
+      "count": 71
     },
     {
       "date": "2026-12-09",
-      "count": 13
+      "count": 11
     },
     {
       "date": "2026-12-10",
-      "count": 6
+      "count": 5
     },
     {
       "date": "2026-12-11",
-      "count": 6
+      "count": 2
     },
     {
       "date": "2026-12-12",
@@ -1543,11 +1543,11 @@
     },
     {
       "date": "2026-12-15",
-      "count": 4
+      "count": 3
     },
     {
       "date": "2026-12-16",
-      "count": 8
+      "count": 16
     }
   ]
 }
