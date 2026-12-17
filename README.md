@@ -79,6 +79,16 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
+### ASTs, Verification, OCR & Observability
+<p>
+  <img src="https://img.shields.io/badge/Tree--sitter-22C55E?style=for-the-badge" alt="Tree-sitter" />
+  <img src="https://img.shields.io/badge/Z3_SMT_Solver-1E40AF?style=for-the-badge" alt="Z3 SMT Solver" />
+  <img src="https://img.shields.io/badge/PyMuPDF_%26_Tesseract_OCR-D97706?style=for-the-badge" alt="PyMuPDF & Tesseract OCR" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Prometheus_%26_Grafana-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus & Grafana" />
+  <img src="https://img.shields.io/badge/structlog-4B5563?style=for-the-badge" alt="structlog" />
+</p>
+
 ---
 
 ## Connect
