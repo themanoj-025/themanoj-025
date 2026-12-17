@@ -27,16 +27,18 @@
   <img src="https://img.shields.io/badge/Bash_Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash Shell" />
 </p>
 
-### ML Systems, Compilers & Inference
+### ML Systems, Compilers & Classical ML
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/ExecuTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="ExecuTorch" />
   <img src="https://img.shields.io/badge/Triton_Kernels-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="Triton Kernels" />
   <img src="https://img.shields.io/badge/Apple_MLX-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple MLX" />
   <img src="https://img.shields.io/badge/vLLM-1E293B?style=for-the-badge" alt="vLLM" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/XGBoost_%26_LightGBM-059669?style=for-the-badge" alt="XGBoost & LightGBM" />
+  <img src="https://img.shields.io/badge/SHAP_Explainability-2563EB?style=for-the-badge" alt="SHAP Explainability" />
   <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/HuggingFace-F9AB00?style=for-the-badge&logo=huggingface&logoColor=white" alt="HuggingFace" />
 </p>
 
 ### AI Agents, MCP & Retrieval
@@ -48,21 +50,33 @@
   <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant" />
   <img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge" alt="FAISS" />
   <img src="https://img.shields.io/badge/ChromaDB-E21A4F?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/Anthropic_Claude-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
   <img src="https://img.shields.io/badge/Google_Gemini-8E75C2?style=for-the-badge&logo=googlebard&logoColor=white" alt="Google Gemini" />
 </p>
 
-### Backend, Testing & DevOps
+### Backend, Frontend & Data
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/WebSockets-0284C7?style=for-the-badge" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/SQLGlot-1E40AF?style=for-the-badge" alt="SQLGlot" />
+</p>
+
+### Testing, Security & DevOps
+<p>
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Hypothesis-7C3AED?style=for-the-badge" alt="Hypothesis" />
   <img src="https://img.shields.io/badge/Mypy_Strict-1F5082?style=for-the-badge" alt="Mypy Strict" />
   <img src="https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black" alt="Ruff" />
+  <img src="https://img.shields.io/badge/Bandit_%26_Gitleaks-DC2626?style=for-the-badge" alt="Bandit & Gitleaks" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ---
