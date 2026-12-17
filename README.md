@@ -15,28 +15,6 @@
 
 ---
 
-## Selected Open-Source Contributions
-
-<p>
-  <a href="https://github.com/ml-explore/mlx">
-    <img src="https://img.shields.io/badge/ml--explore%2Fmlx-CPU_SDPA_NaN_Fix-000000?style=for-the-badge&logo=apple&logoColor=white" alt="ml-explore/mlx" />
-  </a>
-  <a href="https://github.com/triton-lang/triton">
-    <img src="https://img.shields.io/badge/triton--lang%2Ftriton-tl.unsqueeze_Scalar_Fix-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="triton-lang/triton" />
-  </a>
-  <a href="https://github.com/pytorch/executorch">
-    <img src="https://img.shields.io/badge/pytorch%2Fexecutorch-RemoveCloneOpsTransform-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="pytorch/executorch" />
-  </a>
-  <a href="https://github.com/unslothai/unsloth">
-    <img src="https://img.shields.io/badge/unslothai%2Funsloth-MCP_Args_Fix_%2320490-059669?style=for-the-badge" alt="unslothai/unsloth" />
-  </a>
-  <a href="https://github.com/ogx-ai/ogx">
-    <img src="https://img.shields.io/badge/ogx--ai%2Fogx-Gemini_base__url_Support-2563EB?style=for-the-badge" alt="ogx-ai/ogx" />
-  </a>
-</p>
-
----
-
 ## Technical Arsenal
 
 ### Languages & Runtimes
