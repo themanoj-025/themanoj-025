@@ -25,17 +25,6 @@
 
 ---
 
-## Flagship Projects
-
-* **[Statlas](https://github.com/themanoj-025/Statlas)** — Data-integrity-first football analytics platform with reconciliation, anomaly detection, versioned FastAPI backend, and Next.js frontend.
-* **[AegisAI](https://github.com/themanoj-025/AegisAI)** — AI-powered security code review agent that analyzes GitHub PRs, validates findings, redacts secrets, and posts inline feedback.
-* **[Veridoc](https://github.com/themanoj-025/Veridoc)** — Privacy-first document intelligence platform with hybrid RAG, local LLMs, OCR, and faithfulness verification.
-* **[FinSight](https://github.com/themanoj-025/FinSight)** — Personal finance and fraud detection system combining Rules + ML + LLM pipelines benchmarked by PR-AUC.
-* **[MatchMind](https://github.com/themanoj-025/MatchMind)** — Real-time TypeScript fantasy sports draft platform with WebSocket bidding and Redis concurrency control.
-* **[sketchwright-mcp](https://github.com/themanoj-025/sketchwright-mcp)** — Deterministic Excalidraw MCP diagram agent and layout engine.
-
----
-
 ## Technical Arsenal
 
 ### Languages & Runtimes
