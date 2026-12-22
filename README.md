@@ -91,27 +91,6 @@
 
 ---
 
-## Featured Projects
-
-| Project | Highlights |
-|---|---|
-| **[AegisAI](https://github.com/themanoj-025/AegisAI)** | AI security platform built with Python & FastAPI |
-| **[FinSight](https://github.com/themanoj-025/FinSight)** | Financial analysis AI agent & ML pipeline |
-| **[Sentinel-Review](https://github.com/themanoj-025/Sentinel-Review)** | Automated AI code review & security analysis |
-| **[Statlas](https://github.com/themanoj-025/Statlas)** | Analytics dashboard & API backed by FastAPI & Redis |
-| **[BookTale](https://github.com/themanoj-025/BookTale)** | Book recommendation platform powered by FastAPI & Redis |
-| **[Emotion-Lens](https://github.com/themanoj-025/Emotion-Lens)** | Multimodal emotion detection across vision & NLP |
-
-### MCP Server Suite
-| Server | Purpose |
-|---|---|
-| **[pennywright-mcp](https://github.com/themanoj-025/pennywright-mcp)** | Model Context Protocol server for pricing & cost tooling |
-| **[schemasherpa-mcp](https://github.com/themanoj-025/schemasherpa-mcp)** | MCP server for schema validation & guidance |
-| **[sketchwright-mcp](https://github.com/themanoj-025/sketchwright-mcp)** | MCP server for diagram generation & tooling |
-| **[specripple-mcp](https://github.com/themanoj-025/specripple-mcp)** | MCP server for specification workflows |
-
----
-
 ## Connect
 
 <p>
