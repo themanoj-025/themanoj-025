@@ -91,21 +91,6 @@
 
 ---
 
-## Featured Projects
-
-| Project | Domain | Stack | Highlights |
-| --- | --- | --- | --- |
-| [**Veridoc**](https://github.com/themanoj-025/Veridoc) | Local-First Hybrid RAG | Python 3.12, FastAPI, Next.js 16 | Zero-cloud BM25 + dense retrieval + Reciprocal Rank Fusion (`322` tests) |
-| [**FinSight**](https://github.com/themanoj-025/FinSight) | Autonomous Finance Analyst | LightGBM, TreeSHAP, FastAPI, Streamlit | 6-model time-series benchmark (CV PR-AUC `0.828 ± 0.055`, `302` tests) |
-| [**Sentinel Review**](https://github.com/themanoj-025/Sentinel-Review) | Autonomous PR-Review Agent | Django 5.1, Celery, Redis | Context-aware, line-anchored inline code reviews (`352` tests) |
-| [**FraudLens**](https://github.com/themanoj-025/Credit-Card-Fraud-Detection-System) | Fraud Detection | XGBoost, FastAPI, Streamlit | Real-time scoring API & monitoring dashboard (`457` tests) |
-| [**Next-Gen-Reco**](https://github.com/themanoj-025/Next-Gen-Reco) | Hybrid Recommender | scikit-learn, FastAPI, Streamlit, Docker | MovieLens 32M (`87K+` titles, `32M+` ratings, `388` tests) |
-| [**MatchMind**](https://github.com/themanoj-025/MatchMind) | Real-Time Platform | TypeScript 5, Node.js 20+, React 19 | Live football prediction & anti-snipe auction draft (`194` tests) |
-| [**Pennywright**](https://github.com/themanoj-025/pennywright-mcp) | MCP FinOps Guardrail | Python, MCP | Offline-first deterministic `Decimal` infra cost estimator |
-| [**SchemaSherpa**](https://github.com/themanoj-025/schemasherpa-mcp) | MCP Migration Engine | Python, PostgreSQL, MySQL | `58` lock/breaking-change rules & zero-downtime rewriter |
-
----
-
 ## Connect
 
 <p>
