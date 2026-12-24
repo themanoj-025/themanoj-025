@@ -91,6 +91,17 @@
 
 ---
 
+## Merged Open-Source Pull Requests
+
+- [neuml/txtai#1787](https://github.com/neuml/txtai/pull/1787) — `fix(scoring): update TFIDF/BM25 stats on delete when document tokens are stored`
+- [unslothai/unsloth#20528](https://github.com/unslothai/unsloth/pull/20528) — `fix(studio): trim leading/trailing whitespace in MCP server arguments (#20490)`
+- [pytorch/executorch#25775](https://github.com/pytorch/executorch/pull/25775) — `[Transforms] Preserve clone in RemoveCloneOpsTransform when input is also an output`
+- [triton-lang/triton#12968](https://github.com/triton-lang/triton/pull/12968) — `Fix tl.unsqueeze on rank-0 scalars by delegating to core.expand_dims`
+- [ml-explore/mlx#4989](https://github.com/ml-explore/mlx/pull/4989) — `Zero out NaNs in CPU scaled_dot_product_attention on all-masked rows`
+- [ogx-ai/ogx#7101](https://github.com/ogx-ai/ogx/pull/7101) — `fix(remote::gemini): support base_url in GeminiConfig and GeminiInferenceAdapter`
+
+---
+
 ## Connect
 
 <p>
