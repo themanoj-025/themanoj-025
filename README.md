@@ -91,6 +91,41 @@
 
 ---
 
+## Featured Projects
+
+### AI / ML & Agents
+| Project | Description |
+|---|---|
+| [AegisAI](https://github.com/themanoj-025/AegisAI) | AI security & intelligent automation platform |
+| [FinSight](https://github.com/themanoj-025/FinSight) | Financial analysis & agentic research assistant |
+| [Emotion-Lens](https://github.com/themanoj-025/Emotion-Lens) | Computer-vision emotion recognition with FastAPI & Streamlit |
+| [Credit-Card-Fraud-Detection-System](https://github.com/themanoj-025/Credit-Card-Fraud-Detection-System) | End-to-end fraud detection pipeline & API |
+| [Next-Gen-Reco](https://github.com/themanoj-025/Next-Gen-Reco) | Next-generation recommendation engine |
+| [Smart-Spam-Detector](https://github.com/themanoj-025/Smart-Spam-Detector) | ML-powered spam detection with CI quality gates |
+| [Price-My-Car](https://github.com/themanoj-025/Price-My-Car) | Used-car price prediction service |
+
+### MCP Servers
+| Project | Description |
+|---|---|
+| [pennywright-mcp](https://github.com/themanoj-025/pennywright-mcp) | Cost & pricing intelligence MCP server |
+| [schemasherpa-mcp](https://github.com/themanoj-025/schemasherpa-mcp) | Deterministic database migration planner & MCP server |
+| [sketchwright-mcp](https://github.com/themanoj-025/sketchwright-mcp) | Diagram & visual sketching MCP server |
+| [specripple-mcp](https://github.com/themanoj-025/specripple-mcp) | Specification change-impact MCP server |
+
+### Full-Stack Apps & Platforms
+| Project | Description |
+|---|---|
+| [Veridoc](https://github.com/themanoj-025/Veridoc) | Document verification & OCR platform |
+| [MatchMind](https://github.com/themanoj-025/MatchMind) | Full-stack matching & analytics web application |
+| [Dabba](https://github.com/themanoj-025/Dabba) | Containerized full-stack application with automated CI/CD |
+| [Statlas](https://github.com/themanoj-025/Statlas) | Interactive statistics & data exploration platform |
+| [Tamasha](https://github.com/themanoj-025/Tamasha) | Full-stack entertainment & event platform |
+| [BookTale](https://github.com/themanoj-025/BookTale) | Book discovery & reading tracker |
+| [Union-Bank](https://github.com/themanoj-025/Union-Bank) | Banking workflow & management application |
+| [Sentinel-Review](https://github.com/themanoj-025/Sentinel-Review) | Automated code review & quality assistant |
+
+---
+
 ## Connect
 
 <p>
