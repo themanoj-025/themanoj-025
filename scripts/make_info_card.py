@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "info-card.svg")
 STATIC = bool(os.environ.get("STATIC"))
 
-W, H = 480, 376
+W, H = 480, 395
 PAD = 20
 TITLEBAR_H = 30
 
@@ -60,7 +60,7 @@ parts = [
 ROWS = [
     ("host",),
     ("kv", "Role", "AI Systems Engineer & Agentic Architect", "#f8fafc", "700"),
-    ("kv", "Focus", "Production LLM Infra, GraphRAG & Vector Search", "#cbd5e1", "500"),
+    ("kv", "Focus", "Production LLM Infra, MCP Servers & GraphRAG", "#cbd5e1", "500"),
     (
         "kv",
         "Mindset",
@@ -71,16 +71,17 @@ ROWS = [
     ),
     ("gap", 0.35),
     ("sec", "TECH ARSENAL"),
-    ("kv", "AI / Agent", "PyTorch, LangGraph, GraphRAG, LlamaIndex", "#c9d1d9", "500"),
+    ("kv", "AI / Agent", "PyTorch, LangGraph, MCP, GraphRAG, LlamaIndex", "#c9d1d9", "500"),
     ("kv", "LLM Infra", "vLLM, Ollama, Unsloth, QLoRA, AWQ/GGUF", "#c9d1d9", "500"),
     ("kv", "Backend", "FastAPI, PostgreSQL, Redis, Qdrant, Neo4j", "#c9d1d9", "500"),
     ("kv", "Cloud", "Docker, AWS, GitHub Actions, Linux", "#c9d1d9", "500"),
     ("gap", 0.35),
     ("sec", "FEATURED WORK"),
-    ("bul", "Match-Mind", "Real-time sports AI platform (Claude + BullMQ)"),
+    ("bul", "MCP Suite", "weftmail, schemasherpa, specripple, sketchwright"),
     ("bul", "AegisAI", "Agentic security code reviewer for GitHub PRs"),
-    ("bul", "Union Bank API", "Concurrent-safe API (RS256 JWT & 2FA)"),
-    ("bul", "Spam Detector", "98.7% accuracy ML Stacking ensemble + SHAP"),
+    ("bul", "FinSight", "Autonomous financial research & analysis agent"),
+    ("bul", "Match-Mind", "Real-time sports AI platform (Claude + BullMQ)"),
+    ("bul", "Union Bank", "Concurrent-safe API (RS256 JWT & 2FA)"),
 ]
 
 LINE_H = 19.0
