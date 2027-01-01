@@ -1,5 +1,5 @@
 requests==2.32.3
-beautifulsoup4==4.12.3
+beautifulsoup4==4.15.0
 pillow
 numpy
 opencv-python
