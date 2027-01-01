@@ -15,14 +15,6 @@
 
 ---
 
-## 2027 Focus
-
-- Scaling **production LLM infrastructure**, **MCP server ecosystems**, and **GraphRAG** pipelines
-- Building reliable, verifiable **agentic AI systems** with strong evaluation, security, and observability
-- Shipping open-source developer tools across Python and TypeScript
-
----
-
 ## Technical Arsenal
 
 ### Languages & Runtimes
