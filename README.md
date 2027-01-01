@@ -15,13 +15,21 @@
 
 ---
 
+## 2027 Focus
+
+- Scaling **production LLM infrastructure**, **MCP server ecosystems**, and **GraphRAG** pipelines
+- Building reliable, verifiable **agentic AI systems** with strong evaluation, security, and observability
+- Shipping open-source developer tools across Python and TypeScript
+
+---
+
 ## Technical Arsenal
 
 ### Languages & Runtimes
 <p>
   <img src="https://img.shields.io/badge/Python_3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12+" />
   <img src="https://img.shields.io/badge/TypeScript_5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5" />
-  <img src="https://img.shields.io/badge/JavaScript_ES2024-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ES2024" />
+  <img src="https://img.shields.io/badge/JavaScript_ES2026-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ES2026" />
   <img src="https://img.shields.io/badge/SQL_(PostgreSQL_%2F_SQLite)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Node.js_20%2B_LTS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 20+ LTS" />
   <img src="https://img.shields.io/badge/Bash_Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash Shell" />
