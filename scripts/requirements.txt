@@ -1,6 +1,2 @@
 requests==2.34.2
-beautifulsoup4==4.12.3
-pillow
-numpy
-opencv-python
-rembg[cpu]
+beautifulsoup4==4.15.0
